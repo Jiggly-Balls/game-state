@@ -41,7 +41,7 @@ _KW_CONSIDER: Tuple[str, str] = ("VAR_KEYWORD", "KEYWORD_ONLY")
 
 class AsyncStateManager(Generic[S]):
     r"""
-    The State Manager used for managing multiple State(s).
+    The Async State Manager used for managing multiple Async States.
 
     :param bound_state_type:
         | The base state class which all states inherit from.
@@ -120,7 +120,7 @@ class AsyncStateManager(Generic[S]):
 
     @current_state.setter
     def current_state(self, _: Any) -> NoReturn:
-        msg = "Cannot overwrite the current state. Use `StateManager.change_state` instead."
+        msg = "Cannot overwrite the current state. Use `AsyncStateManager.change_state` instead."
 
         raise ValueError(msg)
 

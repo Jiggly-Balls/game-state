@@ -41,7 +41,7 @@ _KW_CONSIDER: Tuple[str, str] = ("VAR_KEYWORD", "KEYWORD_ONLY")
 
 class StateManager(Generic[S]):
     r"""
-    The State Manager used for managing multiple State(s).
+    The State Manager used for managing multiple States.
 
     :param bound_state_type:
         | The base state class which all states inherit from.
